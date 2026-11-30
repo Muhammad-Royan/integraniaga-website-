@@ -317,3 +317,95 @@
             </p>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mt-8">
+                <div class="bg-[#f8faf9] p-5 rounded-2xl border border-slate-200/80">
+                    <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Registered Company Name</span>
+                    <span class="block text-sm sm:text-base font-extrabold text-slate-900 mt-1">PT Integra Niaga Komoditas</span>
+                </div>
+
+                <div class="bg-[#f8faf9] p-5 rounded-2xl border border-slate-200/80">
+                    <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Business Identification Number (NIB)</span>
+                    <span class="block text-sm sm:text-base font-extrabold text-[#15603a] mt-1">2105260123796</span>
+                </div>
+
+                <div class="bg-[#f8faf9] p-5 rounded-2xl border border-slate-200/80">
+                    <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Ministry Decree / AHU Number</span>
+                    <span class="block text-sm sm:text-base font-extrabold text-[#15603a] mt-1">AHU-010223.AH.01.30.Tahun 2026</span>
+                </div>
+
+                <div class="bg-[#f8faf9] p-5 rounded-2xl border border-slate-200/80">
+                    <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Headquarters &amp; Official Contact</span>
+                    <span class="block text-sm font-bold text-slate-900 mt-1">Pemalang, Central Java, Indonesia</span>
+                    <span class="block text-xs text-slate-500 mt-0.5">info@integraniaga.online</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- CLEAN COMPACT FOOTER -->
+<footer class="bg-[#0d3622] text-white py-10 px-4 sm:px-6 lg:px-8 border-t border-white/10 mt-auto">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-white/10">
+        <div class="space-y-1.5 max-w-md">
+            <h3 class="font-bold text-base sm:text-lg text-[#c89b3c]">PT Integra Niaga Komoditas</h3>
+            <p class="text-gray-300 text-xs sm:text-sm leading-relaxed">
+                Professional export trading enterprise connecting verified Indonesian certified suppliers with global B2B markets for pure organic coconut sugar.
+            </p>
+        </div>
+        <div class="text-gray-300 text-xs sm:text-sm space-y-1 md:text-right">
+            <p><strong>Office Address:</strong> Pemalang, Central Java, Indonesia</p>
+            <p><strong>Official Email:</strong> info@integraniaga.online</p>
+            <p class="text-xs text-gray-400 pt-1"><a href="about.html#legality" class="text-[#c89b3c] hover:underline">View Corporate Legality &amp; Registration &rarr;</a></p>
+        </div>
+    </div>
+    <div class="max-w-7xl mx-auto pt-6 text-center text-gray-400 text-xs">
+        &copy; 2026 PT Integra Niaga Komoditas. All Rights Reserved.
+    </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const isOpen = mobileMenu.classList.toggle('is-open');
+            menuBtn.classList.toggle('is-open', isOpen);
+            menuBtn.setAttribute('aria-expanded', isOpen);
+        });
+        document.addEventListener('click', (e) => {
+            if (!menuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
+                mobileMenu.classList.remove('is-open');
+                menuBtn.classList.remove('is-open');
+                menuBtn.setAttribute('aria-expanded', 'false');
+            }
+        });
+    }
+
+    const revealElements = document.querySelectorAll('.reveal');
+    const triggerReveal = () => {
+        const triggerBottom = window.innerHeight * 0.92;
+        revealElements.forEach((el) => {
+            if (el.getBoundingClientRect().top < triggerBottom) {
+                el.classList.add('active');
+            }
+        });
+    };
+
+    if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1 });
+        revealElements.forEach((el) => observer.observe(el));
+    }
+
+    window.addEventListener('scroll', triggerReveal, { passive: true });
+    setTimeout(triggerReveal, 80);
+});
+</script>
+</body>
+</html>
