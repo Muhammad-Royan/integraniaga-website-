@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B2B Export Load & RFQ Simulator | PT Integra Niaga Komoditas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #f8faf9;
+            color: #475569;
+        }
+        .b2b-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
+        }
+        .grade-btn-active {
+            border: 2px solid #15603a !important;
+            background-color: #f0f7f4 !important;
+        }
+        .grade-btn-inactive {
+            border: 1px solid #cbd5e1 !important;
+            background-color: #ffffff !important;
+        }
+        .grade-btn-inactive:hover {
+            border-color: #15603a !important;
+            background-color: #f8faf9 !important;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col text-slate-600">
+
+    <!-- Top Bar -->
+    <header class="bg-[#0d3622] border-b border-[#c89b3c]/40 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-[#15603a] border border-[#c89b3c]/60 flex items-center justify-center font-extrabold text-slate-300 text-sm shadow-inner">
+                    IN
+                </div>
+                <div>
+                    <span class="block font-extrabold text-slate-200 text-sm sm:text-base tracking-tight">PT Integra Niaga Komoditas</span>
+                    <span class="block text-xs text-slate-400">B2B Export Load, Moisture Protection &amp; RFQ Simulator</span>
+                </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 text-xs">
+                <span class="px-3 py-1.5 rounded-full bg-white/10 text-slate-300 font-bold border border-[#c89b3c]/50">Moisture Spec: &le; 2.0%</span>
+                <span class="px-3 py-1.5 rounded-full bg-[#15603a] text-slate-300 font-semibold border border-[#c89b3c]/40">Capacity: Up to 100 MT/mo</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-8">
+
+        <!-- Intro -->
+        <div class="space-y-2.5 max-w-3xl">
+            <span class="text-xs font-bold uppercase tracking-wider px-3.5 py-1 rounded-full bg-slate-200/70 text-slate-600 border border-slate-300 inline-block">
+                Wholesale Procurement Planner
+            </span>
+            <h1 class="text-2xl sm:text-4xl font-extrabold text-slate-700 tracking-tight">
+                Container Loadability &amp; Export RFQ Builder
+            </h1>
+            <p class="text-slate-500 text-sm sm:text-base leading-relaxed">
+                Configure your organic coconut sugar granulation grade, packaging format, container stuffing mode, and target shipment volume to estimate payload, desiccant units, and generate a structured RFQ brief.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+            <!-- Left Column: Configuration Controls (7 cols) -->
+            <div class="lg:col-span-7 b2b-card rounded-3xl p-6 sm:p-8 space-y-6">
+                <h2 class="text-lg font-extrabold text-slate-700 border-b border-slate-200 pb-3.5">1. Shipment &amp; Specification Parameters</h2>
+
+                <!-- Grade -->
+                <div class="space-y-2.5">
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-600">Granulation &amp; Grade</label>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="grade-options">
+                        <button type="button" data-grade="Fine Granulated (16–18 Mesh)" class="grade-btn grade-btn-active p-3.5 rounded-2xl text-left transition cursor-pointer">
+                            <span class="block text-xs font-bold text-slate-500">16–18 Mesh</span>
+                            <span class="block text-sm font-extrabold text-slate-700 mt-0.5">Fine Granulated</span>
+                            <span class="block text-[11px] text-slate-500 mt-0.5">Retail, coffee &amp; culinary</span>
+                        </button>
+                        <button type="button" data-grade="Ultra-Fine Powder (20+ Mesh)" class="grade-btn grade-btn-inactive p-3.5 rounded-2xl text-left transition cursor-pointer">
+                            <span class="block text-xs font-bold text-slate-500">20+ Mesh</span>
+                            <span class="block text-sm font-extrabold text-slate-700 mt-0.5">Ultra-Fine Powder</span>
+                            <span class="block text-[11px] text-slate-500 mt-0.5">Chocolate, bakery &amp; dry mix</span>
+                        </button>
+                        <button type="button" data-grade="Custom OEM Spec (14–24 Mesh)" class="grade-btn grade-btn-inactive p-3.5 rounded-2xl text-left transition cursor-pointer">
+                            <span class="block text-xs font-bold text-slate-500">14–24 Mesh</span>
+                            <span class="block text-sm font-extrabold text-slate-700 mt-0.5">Custom OEM Spec</span>
+                            <span class="block text-[11px] text-slate-500 mt-0.5">Tailored roast &amp; mesh</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Packaging & Unit Weight -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="space-y-1.5">
+                        <label for="pkg-type" class="block text-xs font-bold uppercase tracking-wider text-slate-600">Packaging Format</label>
+                        <select id="pkg-type" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm font-semibold text-slate-600 focus:outline-none focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a]">
+                            <option value="Multi-Layer Kraft Bag + Heat-Sealed PE Liner">Multi-Layer Kraft Bag + PE Liner</option>
+                            <option value="Corrugated Carton Box + Food-Grade Liner">Corrugated Carton + Food Liner</option>
+                        </select>
+                    </div>
+                    <div class="space-y-1.5">
+                        <label for="unit-weight" class="block text-xs font-bold uppercase tracking-wider text-slate-600">Net Weight per Unit</label>
+                        <select id="unit-weight" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm font-semibold text-slate-600 focus:outline-none focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a]">
+                            <option value="25" selected>25 kg / unit</option>
+                            <option value="20">20 kg / unit</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Container & Loading -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="space-y-1.5">
+                        <label for="container-type" class="block text-xs font-bold uppercase tracking-wider text-slate-600">Container Type</label>
+                        <select id="container-type" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm font-semibold text-slate-600 focus:outline-none focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a]">
+                            <option value="20ft" selected>20ft Standard FCL</option>
+                            <option value="40hc">40ft High Cube (HC)</option>
+                        </select>
+                    </div>
+                    <div class="space-y-1.5">
+                        <label for="loading-mode" class="block text-xs font-bold uppercase tracking-wider text-slate-600">Stuffing Configuration</label>
+                        <select id="loading-mode" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm font-semibold text-slate-600 focus:outline-none focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a]">
+                            <option value="floor" selected>Floor-Loaded (Max Payload)</option>
+                            <option value="pallet">ISPM-15 Palletized (Forklift Ready)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Number of Containers & Transit Lane -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="space-y-1.5">
+                        <div class="flex justify-between items-center">
+                            <label for="container-qty" class="text-xs font-bold uppercase tracking-wider text-slate-600">Container Quantity</label>
+                            <span id="container-qty-label" class="text-xs font-extrabold text-slate-600 bg-slate-200/80 px-2.5 py-0.5 rounded-full">1 Container</span>
+                        </div>
+                        <input id="container-qty" type="range" min="1" max="5" value="1" class="w-full accent-[#15603a] cursor-pointer mt-2">
+                        <div class="flex justify-between text-[11px] font-medium text-slate-500">
+                            <span>1 FCL</span>
+                            <span>3 FCL</span>
+                            <span>5 FCL (Max ~100 MT)</span>
+                        </div>
+                    </div>
+                    <div class="space-y-1.5">
+                        <label for="transit-zone" class="block text-xs font-bold uppercase tracking-wider text-slate-600">Destination Climate / Lane</label>
+                        <select id="transit-zone" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-sm font-semibold text-slate-600 focus:outline-none focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a]">
+                            <option value="eu-na" selected>North America / Europe (Long Maritime)</option>
+                            <option value="apac">Asia Pacific / Middle East (Regional)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Buyer Details -->
+                <div class="pt-5 border-t border-slate-200 space-y-3.5">
+                    <h3 class="text-sm font-extrabold text-slate-700">2. Importer &amp; Destination Details (Optional for Draft)</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <input id="buyer-company" type="text" placeholder="Company Name" class="px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-600 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a]">
+                        <input id="buyer-port" type="text" placeholder="Destination Port (e.g. Hamburg)" class="px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm text-slate-600 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a]">
+                        <select id="incoterm-select" class="px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-sm font-semibold text-slate-600 focus:outline-none focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a]">
+                            <option value="FOB Semarang / Jakarta">FOB (Semarang / Jakarta)</option>
+                            <option value="CIF Destination Port">CIF Destination Port</option>
+                            <option value="CFR Destination Port">CFR Destination Port</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Live Calculation & RFQ Output (Semua tulisan warna abu-abu) -->
+            <div class="lg:col-span-5 space-y-6">
+                <div class="bg-[#0d3622] text-slate-300 rounded-3xl p-6 sm:p-8 shadow-xl border-2 border-[#c89b3c]/60 space-y-6 relative overflow-hidden">
+                    <!-- Aksen Garis Emas Atas -->
+                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#c89b3c] via-[#f3c669] to-[#c89b3c]"></div>
+
+                    <div class="flex items-start justify-between gap-3 border-b border-[#c89b3c]/30 pb-4 pt-1">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Estimated Load Summary</span>
+                            <h2 class="text-xl font-extrabold text-slate-200 mt-0.5" id="summary-container-title">1 &times; 20ft Standard FCL</h2>
+                        </div>
+                        <span class="px-3.5 py-1.5 rounded-full bg-[#15603a] border border-[#c89b3c]/70 text-xs font-bold text-slate-300 shrink-0 shadow-sm" id="summary-pallet-badge">Floor-Loaded</span>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-[#12462c] border border-[#c89b3c]/40 rounded-2xl p-4 shadow-inner">
+                            <span class="block text-[11px] font-semibold uppercase tracking-wider text-slate-400">Total Net Payload</span>
+                            <span class="block text-xl sm:text-2xl font-extrabold text-slate-200 mt-1" id="out-net-mt">18.0 – 20.0 MT</span>
+                            <span class="block text-[11px] text-slate-400 mt-1" id="out-units">720 – 800 units (25 kg)</span>
+                        </div>
+                        <div class="bg-[#12462c] border border-[#c89b3c]/40 rounded-2xl p-4 shadow-inner">
+                            <span class="block text-[11px] font-semibold uppercase tracking-wider text-slate-400">Desiccant &amp; Liner Spec</span>
+                            <span class="block text-base sm:text-lg font-extrabold text-slate-200 mt-1" id="out-desiccant">6 – 8 Units / FCL</span>
+                            <span class="block text-[11px] text-slate-400 mt-1">Food-grade PE + kraft liner</span>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2.5 text-xs bg-[#092718] rounded-2xl p-4 border border-[#c89b3c]/35">
+                        <div class="flex justify-between gap-2">
+                            <span class="text-slate-400">Selected Grade:</span>
+                            <span class="font-bold text-slate-300 text-right" id="out-grade">Fine Granulated (16–18 Mesh)</span>
+                        </div>
+                        <div class="flex justify-between gap-2">
+                            <span class="text-slate-400">Moisture Guarantee:</span>
+                            <span class="font-bold text-slate-300 text-right">Max &le; 2.0% (Pre-Shipment CoA)</span>
+                        </div>
+                        <div class="flex justify-between gap-2">
+                            <span class="text-slate-400">Monthly Capacity Fit:</span>
+                            <span class="font-bold text-slate-300 text-right" id="out-capacity-fit">Within 100 MT/mo limit</span>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <label for="rfq-draft" class="text-xs font-bold uppercase tracking-wider text-slate-300">Ready-to-Send RFQ Brief</label>
+                            <button type="button" id="copy-rfq-btn" class="text-xs font-bold bg-slate-200 hover:bg-slate-300 text-slate-700 px-3.5 py-1.5 rounded-lg shadow transition cursor-pointer">
+                                Copy Brief
+                            </button>
+                        </div>
+                        <textarea id="rfq-draft" rows="7" readonly class="w-full p-4 rounded-2xl bg-[#ffffff] border border-[#c89b3c]/50 text-xs text-slate-600 font-medium leading-relaxed focus:outline-none font-mono shadow-inner"></textarea>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-[#0d3622] text-slate-400 text-xs py-6 px-4 text-center border-t border-[#c89b3c]/40 mt-auto">
+        PT Integra Niaga Komoditas &bull; Pemalang, Central Java, Indonesia &bull; <span class="text-slate-300 font-semibold">info@integraniaga.online</span>
+    </footer>
+
+    <script>
+        (function () {
+            let selectedGrade = 'Fine Granulated (16–18 Mesh)';
+
+            const gradeButtons = document.querySelectorAll('.grade-btn');
+            const pkgTypeEl = document.getElementById('pkg-type');
+            const unitWeightEl = document.getElementById('unit-weight');
+            const containerTypeEl = document.getElementById('container-type');
+            const loadingModeEl = document.getElementById('loading-mode');
+            const containerQtyEl = document.getElementById('container-qty');
+            const containerQtyLabelEl = document.getElementById('container-qty-label');
+            const transitZoneEl = document.getElementById('transit-zone');
+            const buyerCompanyEl = document.getElementById('buyer-company');
+            const buyerPortEl = document.getElementById('buyer-port');
+            const incotermEl = document.getElementById('incoterm-select');
+
+            const summaryTitleEl = document.getElementById('summary-container-title');
+            const summaryBadgeEl = document.getElementById('summary-pallet-badge');
+            const outNetMtEl = document.getElementById('out-net-mt');
+            const outUnitsEl = document.getElementById('out-units');
+            const outDesiccantEl = document.getElementById('out-desiccant');
+            const outGradeEl = document.getElementById('out-grade');
+            const outCapacityFitEl = document.getElementById('out-capacity-fit');
+            const rfqDraftEl = document.getElementById('rfq-draft');
+            const copyBtn = document.getElementById('copy-rfq-btn');
+
+            const payloadTable = {
+                '20ft': {
+                    floor: [18.0, 20.0],
+                    pallet: [15.0, 16.0],
+                    label: '20ft Standard FCL'
+                },
+                '40hc': {
+                    floor: [26.0, 27.0],
+                    pallet: [24.0, 25.0],
+                    label: '40ft High Cube (HC)'
+                }
+            };
+
+            gradeButtons.forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    gradeButtons.forEach((b) => {
+                        b.classList.remove('grade-btn-active');
+                        b.classList.add('grade-btn-inactive');
+                    });
+                    btn.classList.remove('grade-btn-inactive');
+                    btn.classList.add('grade-btn-active');
+                    selectedGrade = btn.getAttribute('data-grade');
+                    updateSimulator();
+                });
+            });
+
+            function updateSimulator() {
+                const cType = containerTypeEl.value;
+                const lMode = loadingModeEl.value;
+                const qty = parseInt(containerQtyEl.value, 10) || 1;
+                const unitKg = parseInt(unitWeightEl.value, 10) || 25;
+                const pkgFormat = pkgTypeEl.value;
+                const zone = transitZoneEl.value;
+                const company = (buyerCompanyEl.value || '').trim() || '[Buyer Company]';
+                const port = (buyerPortEl.value || '').trim() || '[Destination Port]';
+     
