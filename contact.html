@@ -226,31 +226,6 @@
         </div>
     </section>
 
-    <!-- EMBEDDED B2B CONTAINER LOAD & RFQ SIMULATOR (MEMANGGIL export_simulator.html) -->
-    <section id="export-load-simulator" class="pt-16 md:pt-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-24">
-        <div class="space-y-2.5 max-w-3xl mb-8 reveal">
-            <span class="text-xs font-bold uppercase tracking-wider px-3.5 py-1 rounded-full bg-[#15603a]/10 text-[#15603a] border border-[#15603a]/20 inline-block">
-                Wholesale Procurement Planner
-            </span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                Container Loadability &amp; Export RFQ Simulator
-            </h2>
-            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                Configure your granulation grade, bulk packaging, and container stuffing mode to calculate net payload, desiccant units, and auto-fill the B2B inquiry form below.
-            </p>
-        </div>
-
-        <div class="w-full reveal">
-            <iframe id="simulator-frame"
-                    src="export_simulator.html"
-                    title="B2B Export Load & RFQ Simulator"
-                    class="w-full border-0 overflow-hidden transition-all duration-200"
-                    style="min-height: 680px;"
-                    scrolling="no">
-            </iframe>
-        </div>
-    </section>
-
     <!-- TWO-CHANNEL B2B COMMUNICATION SECTION -->
     <section class="py-16 md:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
@@ -330,11 +305,11 @@
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-slate-700 mb-1.5">Company Name *</label>
-                            <input id="form-company" type="text" name="company" placeholder="e.g. Global Foods Ltd." required class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a] focus:outline-none bg-[#f8faf9] text-slate-900 text-sm transition">
+                            <input type="text" name="company" placeholder="e.g. Global Foods Ltd." required class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a] focus:outline-none bg-[#f8faf9] text-slate-900 text-sm transition">
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-slate-700 mb-1.5">Country / Destination Port *</label>
-                            <input id="form-country" type="text" name="country" placeholder="e.g. Germany / Hamburg" required class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a] focus:outline-none bg-[#f8faf9] text-slate-900 text-sm transition">
+                            <input type="text" name="country" placeholder="e.g. Germany / Hamburg" required class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a] focus:outline-none bg-[#f8faf9] text-slate-900 text-sm transition">
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-slate-700 mb-1.5">Business Email *</label>
@@ -359,6 +334,30 @@
                 </form>
             </div>
 
+        </div>
+    </section>
+
+    <!-- EMBEDDED CALCULATOR FILE (export_simulator.html) -->
+    <section id="export-load-simulator" class="py-16 md:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-200 scroll-mt-24 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 reveal">
+            <div class="space-y-1.5 max-w-2xl">
+                <span class="text-xs bg-[#15603a]/10 text-[#15603a] font-bold px-3.5 py-1 rounded-full uppercase tracking-wider inline-block border border-[#15603a]/20">
+                    Wholesale Procurement Planner
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+                    Container Loadability &amp; Export RFQ Builder
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Interactive load calculator linked directly from <code class="text-xs font-bold text-[#15603a]">export_simulator.html</code>.
+                </p>
+            </div>
+            <a href="export_simulator.html" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#15603a] hover:underline shrink-0">
+                Open Fullscreen Calculator &rarr;
+            </a>
+        </div>
+
+        <div class="w-full rounded-3xl overflow-hidden border border-slate-200 bg-white shadow-lg reveal">
+            <iframe id="simulator-frame" src="export_simulator.html" title="B2B Export Load & RFQ Simulator" loading="lazy" class="w-full h-[980px] sm:h-[820px] lg:h-[680px] border-0 block"></iframe>
         </div>
     </section>
 
@@ -427,25 +426,24 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('scroll', triggerReveal, { passive: true });
     setTimeout(triggerReveal, 80);
 
-    // Listener untuk iframe export_simulator.html (Auto-height & Auto-fill form)
-    const simulatorFrame = document.getElementById('simulator-frame');
+    // Sinkronisasi tinggi & data RFQ dari file export_simulator.html
+    const simFrame = document.getElementById('simulator-frame');
     const formVolumeEl = document.getElementById('form-volume');
     const formMessageEl = document.getElementById('form-message');
 
     window.addEventListener('message', (event) => {
-        if (!event.data || typeof event.data !== 'object') return;
+        const data = event.data;
+        if (!data || typeof data !== 'object') return;
 
-        if (event.data.type === 'RFQ_SIMULATOR_RESIZE' && simulatorFrame && event.data.height) {
-            simulatorFrame.style.height = (event.data.height + 16) + 'px';
+        if (data.type === 'RFQ_SIMULATOR_RESIZE' && simFrame && typeof data.height === 'number') {
+            simFrame.style.height = `${Math.max(540, data.height + 16)}px`;
         }
 
-        if (event.data.type === 'RFQ_SIMULATOR_APPLY') {
-            if (formVolumeEl && event.data.volume) formVolumeEl.value = event.data.volume;
-            if (formMessageEl && event.data.draft) formMessageEl.value = event.data.draft;
+        if (data.type === 'RFQ_SIMULATOR_APPLY') {
+            if (formVolumeEl && data.volume) formVolumeEl.value = data.volume;
+            if (formMessageEl && data.draft) formMessageEl.value = data.draft;
             const formTarget = document.getElementById('b2b-inquiry-form');
-            if (formTarget) {
-                formTarget.scrollIntoView({ behavior: 'smooth' });
-            }
+            if (formTarget) formTarget.scrollIntoView({ behavior: 'smooth' });
         }
     });
 });
