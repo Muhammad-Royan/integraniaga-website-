@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="style.css?v=5.0">
+    <link rel="stylesheet" href="style.css?v=6.0">
 
     <style>
         body {
@@ -57,6 +57,57 @@
                 );
             }
         }
+
+        /* =========================================================
+           ANIMASI MENU MOBILE "KIPAS MEKAR" (RADIAL FAN UNFOLD)
+           ========================================================= */
+        .hamburger-line {
+            transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.25s ease;
+            transform-origin: center;
+        }
+        #menu-btn.is-open .line-1 {
+            transform: translateY(9px) rotate(45deg);
+        }
+        #menu-btn.is-open .line-2 {
+            opacity: 0;
+            transform: scaleX(0);
+        }
+        #menu-btn.is-open .line-3 {
+            transform: translateY(-9px) rotate(-45deg);
+        }
+
+        .fan-menu {
+            transform-origin: 92% 0%;
+            opacity: 0;
+            transform: perspective(600px) rotate(-14deg) scale(0.15);
+            visibility: hidden;
+            pointer-events: none;
+            transition: transform 0.45s cubic-bezier(0.22, 1.35, 0.36, 1),
+                        opacity 0.28s ease,
+                        visibility 0.35s;
+        }
+        .fan-menu.is-open {
+            opacity: 1;
+            transform: perspective(600px) rotate(0deg) scale(1);
+            visibility: visible;
+            pointer-events: auto;
+        }
+        .fan-menu a {
+            opacity: 0;
+            transform: translateX(14px) rotate(-2deg);
+            transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), color 0.2s ease, background-color 0.2s ease;
+        }
+        .fan-menu.is-open a {
+            opacity: 1;
+            transform: translateX(0) rotate(0deg);
+        }
+        .fan-menu.is-open a:nth-child(1) { transition-delay: 0.04s; }
+        .fan-menu.is-open a:nth-child(2) { transition-delay: 0.08s; }
+        .fan-menu.is-open a:nth-child(3) { transition-delay: 0.12s; }
+        .fan-menu.is-open a:nth-child(4) { transition-delay: 0.16s; }
+        .fan-menu.is-open a:nth-child(5) { transition-delay: 0.20s; }
+        .fan-menu.is-open a:nth-child(6) { transition-delay: 0.24s; }
+        .fan-menu.is-open a:nth-child(7) { transition-delay: 0.28s; }
 
         .b2b-card {
             background: #ffffff;
@@ -107,22 +158,22 @@
             <a href="contact.html" class="text-slate-700 hover:text-[#15603a] transition">CONTACT</a>
         </div>
 
-        <!-- Mobile Hamburger Button -->
-        <button id="menu-btn" class="lg:hidden text-slate-800 flex flex-col justify-between w-6 h-5 focus:outline-none cursor-pointer" aria-label="Toggle Menu">
-            <span class="w-full h-0.5 bg-slate-800 rounded"></span>
-            <span class="w-full h-0.5 bg-slate-800 rounded"></span>
-            <span class="w-full h-0.5 bg-slate-800 rounded"></span>
+        <!-- Mobile Hamburger Button (Animasi Garis -> X) -->
+        <button id="menu-btn" class="lg:hidden text-slate-800 flex flex-col justify-between w-6 h-5 focus:outline-none cursor-pointer relative z-50" aria-label="Toggle Menu" aria-expanded="false">
+            <span class="hamburger-line line-1 w-full h-0.5 bg-slate-800 rounded"></span>
+            <span class="hamburger-line line-2 w-full h-0.5 bg-slate-800 rounded"></span>
+            <span class="hamburger-line line-3 w-full h-0.5 bg-slate-800 rounded"></span>
         </button>
 
-        <!-- Mobile Dropdown Menu -->
-        <div id="mobile-menu" class="hidden lg:hidden absolute top-full right-4 mt-2 w-60 bg-white shadow-2xl rounded-2xl border border-slate-200 flex flex-col py-3 px-5 z-50 text-xs font-bold tracking-wider uppercase">
-            <a href="index.html" class="py-3 text-slate-700 hover:text-[#15603a] border-b border-slate-100">HOME</a>
-            <a href="about.html" class="py-3 text-[#15603a] border-b border-slate-100">ABOUT US</a>
-            <a href="products.html" class="py-3 text-slate-700 hover:text-[#15603a] border-b border-slate-100">PRODUCT</a>
-            <a href="packaging.html" class="py-3 text-slate-700 hover:text-[#15603a] border-b border-slate-100">PACKAGING</a>
-            <a href="quality.html" class="py-3 text-slate-700 hover:text-[#15603a] border-b border-slate-100">QUALITY</a>
-            <a href="blog.html" class="py-3 text-slate-700 hover:text-[#15603a] border-b border-slate-100">BLOG</a>
-            <a href="contact.html" class="py-3 text-slate-700 hover:text-[#15603a]">CONTACT</a>
+        <!-- Mobile Dropdown Menu (Animasi Kipas Mekar dari Pojok Kanan Atas) -->
+        <div id="mobile-menu" class="fan-menu lg:hidden absolute top-full right-4 mt-2 w-64 bg-white shadow-2xl rounded-2xl border border-slate-200/90 flex flex-col py-3 px-4 z-50 text-xs font-bold tracking-wider uppercase">
+            <a href="index.html" class="py-3 px-2 rounded-lg text-slate-700 hover:text-[#15603a] hover:bg-slate-50 border-b border-slate-100">HOME</a>
+            <a href="about.html" class="py-3 px-2 rounded-lg text-[#15603a] bg-[#15603a]/5 border-b border-slate-100">ABOUT US</a>
+            <a href="products.html" class="py-3 px-2 rounded-lg text-slate-700 hover:text-[#15603a] hover:bg-slate-50 border-b border-slate-100">PRODUCT</a>
+            <a href="packaging.html" class="py-3 px-2 rounded-lg text-slate-700 hover:text-[#15603a] hover:bg-slate-50 border-b border-slate-100">PACKAGING</a>
+            <a href="quality.html" class="py-3 px-2 rounded-lg text-slate-700 hover:text-[#15603a] hover:bg-slate-50 border-b border-slate-100">QUALITY</a>
+            <a href="blog.html" class="py-3 px-2 rounded-lg text-slate-700 hover:text-[#15603a] hover:bg-slate-50 border-b border-slate-100">BLOG</a>
+            <a href="contact.html" class="py-3 px-2 rounded-lg text-slate-700 hover:text-[#15603a] hover:bg-slate-50">CONTACT</a>
         </div>
     </nav>
 </header>
@@ -197,7 +248,10 @@
 
             <div class="lg:col-span-5 reveal delay-1">
                 <div class="rounded-3xl overflow-hidden shadow-xl border border-slate-200 bg-slate-100">
-                    <img src="image_98e0ef94.jpg" alt="PT Integra Niaga Komoditas Operations" class="w-full h-80 sm:h-96 object-cover">
+                    <img src="image_98e0ef94.jpg" 
+                         onerror="this.onerror=null; this.src='FB_IMG_1784100143834.jpg';" 
+                         alt="PT Integra Niaga Komoditas Operations" 
+                         class="w-full h-80 sm:h-96 object-cover">
                 </div>
             </div>
         </div>
@@ -263,91 +317,3 @@
             </p>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mt-8">
-                <div class="bg-[#f8faf9] p-5 rounded-2xl border border-slate-200/80">
-                    <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Registered Company Name</span>
-                    <span class="block text-sm sm:text-base font-extrabold text-slate-900 mt-1">PT Integra Niaga Komoditas</span>
-                </div>
-
-                <div class="bg-[#f8faf9] p-5 rounded-2xl border border-slate-200/80">
-                    <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Business Identification Number (NIB)</span>
-                    <span class="block text-sm sm:text-base font-extrabold text-[#15603a] mt-1">2105260123796</span>
-                </div>
-
-                <div class="bg-[#f8faf9] p-5 rounded-2xl border border-slate-200/80">
-                    <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Ministry Decree / AHU Number</span>
-                    <span class="block text-sm sm:text-base font-extrabold text-[#15603a] mt-1">AHU-010223.AH.01.30.Tahun 2026</span>
-                </div>
-
-                <div class="bg-[#f8faf9] p-5 rounded-2xl border border-slate-200/80">
-                    <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Headquarters &amp; Official Contact</span>
-                    <span class="block text-sm font-bold text-slate-900 mt-1">Pemalang, Central Java, Indonesia</span>
-                    <span class="block text-xs text-slate-500 mt-0.5">info@integraniaga.online</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-</main>
-
-<!-- CLEAN COMPACT FOOTER -->
-<footer class="bg-[#0d3622] text-white py-10 px-4 sm:px-6 lg:px-8 border-t border-white/10 mt-auto">
-    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-white/10">
-        <div class="space-y-1.5 max-w-md">
-            <h3 class="font-bold text-base sm:text-lg text-[#c89b3c]">PT Integra Niaga Komoditas</h3>
-            <p class="text-gray-300 text-xs sm:text-sm leading-relaxed">
-                Professional export trading enterprise connecting verified Indonesian certified suppliers with global B2B markets for pure organic coconut sugar.
-            </p>
-        </div>
-        <div class="text-gray-300 text-xs sm:text-sm space-y-1 md:text-right">
-            <p><strong>Office Address:</strong> Pemalang, Central Java, Indonesia</p>
-            <p><strong>Official Email:</strong> info@integraniaga.online</p>
-            <p class="text-xs text-gray-400 pt-1"><a href="about.html#legality" class="text-[#c89b3c] hover:underline">View Corporate Legality &amp; Registration &rarr;</a></p>
-        </div>
-    </div>
-    <div class="max-w-7xl mx-auto pt-6 text-center text-gray-400 text-xs">
-        &copy; 2026 PT Integra Niaga Komoditas. All Rights Reserved.
-    </div>
-</footer>
-
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-    const menuBtn = document.getElementById('menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-
-    if (menuBtn && mobileMenu) {
-        menuBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            mobileMenu.classList.toggle('hidden');
-        });
-        document.addEventListener('click', (e) => {
-            if (!menuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
-                mobileMenu.classList.add('hidden');
-            }
-        });
-    }
-
-    const revealElements = document.querySelectorAll('.reveal');
-    const triggerReveal = () => {
-        const triggerBottom = window.innerHeight * 0.92;
-        revealElements.forEach((el) => {
-            if (el.getBoundingClientRect().top < triggerBottom) {
-                el.classList.add('active');
-            }
-        });
-    };
-
-    if ('IntersectionObserver' in window) {
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) entry.target.classList.add('active');
-            });
-        }, { threshold: 0.1 });
-        revealElements.forEach((el) => observer.observe(el));
-    }
-
-    window.addEventListener('scroll', triggerReveal, { passive: true });
-    setTimeout(triggerReveal, 80);
-});
-</script>
-</body>
-</html>
