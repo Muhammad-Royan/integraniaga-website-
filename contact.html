@@ -212,8 +212,8 @@
                         <span>Request Official Quotation</span>
                         <span>&rarr;</span>
                     </a>
-                    <a href="#export-load-simulator" class="bg-black/20 hover:bg-white/15 backdrop-blur-xs border border-white/50 text-white px-6 py-3 rounded-lg font-semibold text-sm transition duration-200">
-                        Container Load Simulator
+                    <a href="https://wa.me/628817941803?text=Hello%20PT%20Integra%20Niaga%20Komoditas,%20I%20would%20like%20to%20inquire%20about%20wholesale%20organic%20coconut%20sugar." target="_blank" rel="noopener noreferrer" class="bg-black/20 hover:bg-white/15 backdrop-blur-xs border border-white/50 text-white px-6 py-3 rounded-lg font-semibold text-sm transition duration-200">
+                        Direct WhatsApp Inquiry
                     </a>
                 </div>
             </div>
@@ -227,7 +227,7 @@
     </section>
 
     <!-- TWO-CHANNEL B2B COMMUNICATION SECTION -->
-    <section class="py-16 md:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <section class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
             
             <!-- Left Column: Direct Channels & Office Info -->
@@ -321,12 +321,12 @@
                         </div>
                         <div>
                             <label class="block text-xs font-bold text-slate-700 mb-1.5">Volume (MT / Month)</label>
-                            <input id="form-volume" type="text" name="volume" placeholder="e.g. 1 FCL / 18–20 MT" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a] focus:outline-none bg-[#f8faf9] text-slate-900 text-sm transition">
+                            <input type="text" name="volume" placeholder="e.g. 1 FCL / 18–20 MT" class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a] focus:outline-none bg-[#f8faf9] text-slate-900 text-sm transition">
                         </div>
                     </div>
                     <div>
                         <label class="block text-xs font-bold text-slate-700 mb-1.5">Inquiry Details *</label>
-                        <textarea id="form-message" name="message" rows="5" placeholder="Please specify mesh grade (e.g. 16–18 mesh), bulk packaging preference (25kg kraft bag or carton), incoterms (FOB/CIF), or sample request..." required class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a] focus:outline-none bg-[#f8faf9] text-slate-900 text-sm transition"></textarea>
+                        <textarea name="message" rows="5" placeholder="Please specify mesh grade (e.g. 16–18 mesh), bulk packaging preference (25kg kraft bag or carton), incoterms (FOB/CIF), or sample request..." required class="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-[#15603a]/20 focus:border-[#15603a] focus:outline-none bg-[#f8faf9] text-slate-900 text-sm transition"></textarea>
                     </div>
                     <button type="submit" class="w-full bg-[#15603a] hover:bg-[#0f472b] text-white py-3.5 rounded-xl text-center cursor-pointer text-sm sm:text-base font-bold shadow-md transition duration-200">
                         Submit Official B2B Inquiry &rarr;
@@ -334,30 +334,6 @@
                 </form>
             </div>
 
-        </div>
-    </section>
-
-    <!-- EMBEDDED CALCULATOR FILE (export_simulator.html) -->
-    <section id="export-load-simulator" class="py-16 md:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-200 scroll-mt-24 space-y-6">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 reveal">
-            <div class="space-y-1.5 max-w-2xl">
-                <span class="text-xs bg-[#15603a]/10 text-[#15603a] font-bold px-3.5 py-1 rounded-full uppercase tracking-wider inline-block border border-[#15603a]/20">
-                    Wholesale Procurement Planner
-                </span>
-                <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-                    Container Loadability &amp; Export RFQ Builder
-                </h2>
-                <p class="text-slate-600 text-sm sm:text-base">
-                    Interactive load calculator linked directly from <code class="text-xs font-bold text-[#15603a]">export_simulator.html</code>.
-                </p>
-            </div>
-            <a href="export_simulator.html" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#15603a] hover:underline shrink-0">
-                Open Fullscreen Calculator &rarr;
-            </a>
-        </div>
-
-        <div class="w-full rounded-3xl overflow-hidden border border-slate-200 bg-white shadow-lg reveal">
-            <iframe id="simulator-frame" src="export_simulator.html" title="B2B Export Load & RFQ Simulator" loading="lazy" class="w-full h-[980px] sm:h-[820px] lg:h-[680px] border-0 block"></iframe>
         </div>
     </section>
 
@@ -425,27 +401,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     window.addEventListener('scroll', triggerReveal, { passive: true });
     setTimeout(triggerReveal, 80);
-
-    // Sinkronisasi tinggi & data RFQ dari file export_simulator.html
-    const simFrame = document.getElementById('simulator-frame');
-    const formVolumeEl = document.getElementById('form-volume');
-    const formMessageEl = document.getElementById('form-message');
-
-    window.addEventListener('message', (event) => {
-        const data = event.data;
-        if (!data || typeof data !== 'object') return;
-
-        if (data.type === 'RFQ_SIMULATOR_RESIZE' && simFrame && typeof data.height === 'number') {
-            simFrame.style.height = `${Math.max(540, data.height + 16)}px`;
-        }
-
-        if (data.type === 'RFQ_SIMULATOR_APPLY') {
-            if (formVolumeEl && data.volume) formVolumeEl.value = data.volume;
-            if (formMessageEl && data.draft) formMessageEl.value = data.draft;
-            const formTarget = document.getElementById('b2b-inquiry-form');
-            if (formTarget) formTarget.scrollIntoView({ behavior: 'smooth' });
-        }
-    });
 });
 </script>
 </body>
