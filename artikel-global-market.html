@@ -28,11 +28,15 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="style.css?v=6.0">
     <style>
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        html, body {
+            max-width: 100%;
             overflow-x: hidden;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             background-color: #ffffff;
             color: #1e293b;
+        }
+        main, section, article, .prose {
+            max-width: 100%;
         }
         .prose p, .prose h3, .prose h4, h1 { word-wrap: break-word; overflow-wrap: break-word; }
 
@@ -144,7 +148,7 @@
     </nav>
 </header>
 
-<main class="flex-grow py-12 sm:py-16 md:py-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto space-y-8 sm:space-y-10">
+<main class="flex-grow w-full py-12 sm:py-16 md:py-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto space-y-8 sm:space-y-10 overflow-x-hidden">
     
     <!-- ARTICLE HEADER -->
     <div class="space-y-4 reveal">
@@ -198,10 +202,10 @@
         </p>
 
         <!-- GLOBAL IMPORT MARKET TABLE -->
-        <div class="my-8 space-y-3 reveal">
+        <div class="my-8 space-y-3 reveal w-full">
             <h4 class="text-lg sm:text-xl font-extrabold text-slate-900">Global Import Market Comparison Table</h4>
-            <div class="overflow-x-auto shadow-md rounded-2xl border border-slate-200">
-                <table class="min-w-full border-collapse bg-white text-left text-xs sm:text-sm md:text-base">
+            <div class="w-full max-w-[calc(100vw-2rem)] sm:max-w-full overflow-x-auto shadow-md rounded-2xl border border-slate-200">
+                <table class="w-full min-w-[540px] border-collapse bg-white text-left text-xs sm:text-sm md:text-base">
                     <thead>
                         <tr class="bg-[#0d3622] text-white">
                             <th class="p-3.5 sm:p-4 font-semibold">Destination Region</th>
