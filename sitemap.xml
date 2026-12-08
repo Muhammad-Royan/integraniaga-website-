@@ -1,51 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url>
-<loc>https://integraniaga.online/</loc>
-<priority>1.0</priority>
-</url>
-<url>
-<loc>https://integraniaga.online/about.html</loc>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://integraniaga.online/products.html</loc>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://integraniaga.online/packaging.html</loc>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://integraniaga.online/quality.html</loc>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://integraniaga.online/blog.html</loc>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://integraniaga.online/artikel-moisture.html</loc>
-<priority>0.7</priority>
-</url>
-<url>
-<loc>https://integraniaga.online/artikel-supply.html</loc>
-<priority>0.7</priority>
-</url>
-<url>
-<loc>https://integraniaga.online/artikel-clean-label.html</loc>
-<priority>0.7</priority>
-</url>
-<url>
-<loc>https://integraniaga.online/artikel-global-market.html</loc>
-<priority>0.7</priority>
-</url>
-<url>
-<loc>https://integraniaga.online/artikel-health-benefits.html</loc>
-<priority>0.7</priority>
-</url>
-<url>
-<loc>https://integraniaga.online/contact.html</loc>
-<priority>0.8</priority>
-</url>
+  <url>
+    <loc>https://integraniaga.online/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://integraniaga.online/about.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://integraniaga.online/products.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://integraniaga.online/packaging.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://integraniaga.online/quality.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://integraniaga.online/blog.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://integraniaga.online/artikel-moisture.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://integraniaga.online/artikel-supply.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://integraniaga.online/artikel-clean-label.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://integraniaga.online/artikel-global-market.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://integraniaga.online/artikel-health-benefits.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://integraniaga.online/contact.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
 </urlset>
