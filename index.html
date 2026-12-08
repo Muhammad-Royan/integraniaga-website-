@@ -3,52 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PT Integra Niaga Komoditas | Indonesian Organic Coconut Sugar Exporter</title>
-    <meta name="description" content="Legally registered Indonesian export trading enterprise supplying pure organic coconut sugar with strict moisture max 2.0% to global B2B markets.">
+    <title>PT Integra Niaga Komoditas | Indonesian Pure Conventional Coconut Sugar Exporter</title>
+    <meta name="description" content="PT Integra Niaga Komoditas is an authorized Indonesian B2B export trading enterprise supplying 100% pure conventional granulated coconut sugar (moisture max 2.0%) from Central Java.">
     
+    <!-- Canonical & OpenGraph Metadata -->
     <link rel="canonical" href="https://integraniaga.online/">
-    
-    <!-- STRUCTURED DATA SEO UNTUK MENEGASKAN NAMA SITUS DI GOOGLE -->
     <meta property="og:site_name" content="PT Integra Niaga Komoditas">
-    <meta property="og:title" content="PT Integra Niaga Komoditas | Indonesian Organic Coconut Sugar Exporter">
-    <meta property="og:description" content="Legally registered Indonesian export trading enterprise supplying pure organic coconut sugar with strict moisture max 2.0% to global B2B markets.">
+    <meta property="og:title" content="PT Integra Niaga Komoditas | Indonesian Coconut Sugar Exporter">
+    <meta property="og:description" content="Authorized Indonesian export enterprise connecting verified Central Java producers with global B2B markets for 100% pure conventional granulated coconut sugar.">
     <meta property="og:url" content="https://integraniaga.online/">
     <meta property="og:type" content="website">
+
+    <!-- Schema.org Structured Data for Google Site Name & Organization -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "PT Integra Niaga Komoditas",
-      "alternateName": ["Integra Niaga Komoditas", "PT Integra Niaga"],
-      "url": "https://integraniaga.online/"
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "PT Integra Niaga Komoditas",
-      "url": "https://integraniaga.online/",
-      "logo": "https://integraniaga.online/file_0000000083188211be4abf4dc874088b.png",
-      "email": "info@integraniaga.online",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Pemalang",
-        "addressRegion": "Central Java",
-        "addressCountry": "ID"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/pt-integra-niaga-komoditas"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "PT Integra Niaga Komoditas",
+          "alternateName": ["Integra Niaga Komoditas", "PT Integra Niaga"],
+          "url": "https://integraniaga.online/"
+        },
+        {
+          "@type": "Organization",
+          "name": "PT Integra Niaga Komoditas",
+          "url": "https://integraniaga.online/",
+          "logo": "https://integraniaga.online/file_0000000083188211be4abf4dc874088b.png",
+          "email": "info@integraniaga.online",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Pemalang",
+            "addressRegion": "Central Java",
+            "addressCountry": "ID"
+          }
+        }
       ]
     }
     </script>
-    
+
     <link rel="icon" type="image/png" href="file_0000000083188211be4abf4dc874088b.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="style.css?v=5.0">
+    <link rel="stylesheet" href="style.css?v=6.0">
 
     <style>
         body {
@@ -58,15 +57,15 @@
             color: #1e293b;
         }
 
-        /* Hero Full Background Overlay: Hijau pekat hanya di belakang teks kiri, jernih di kanan */
+        /* Hero Natural Gradient Overlay */
         .hero-natural-overlay {
             background: linear-gradient(
                 90deg,
                 #0d3622 0%,
-                #0d3622 36%,
-                rgba(13, 54, 34, 0.85) 52%,
-                rgba(13, 54, 34, 0.15) 75%,
-                rgba(0, 0, 0, 0.05) 100%
+                #0d3622 38%,
+                rgba(13, 54, 34, 0.88) 54%,
+                rgba(13, 54, 34, 0.25) 78%,
+                rgba(0, 0, 0, 0.08) 100%
             );
         }
 
@@ -74,9 +73,9 @@
             .hero-natural-overlay {
                 background: linear-gradient(
                     180deg,
-                    rgba(13, 54, 34, 0.90) 0%,
-                    rgba(13, 54, 34, 0.78) 55%,
-                    rgba(13, 54, 34, 0.45) 100%
+                    rgba(13, 54, 34, 0.92) 0%,
+                    rgba(13, 54, 34, 0.82) 58%,
+                    rgba(13, 54, 34, 0.52) 100%
                 );
             }
         }
@@ -132,6 +131,7 @@
         .fan-menu.is-open a:nth-child(6) { transition-delay: 0.24s; }
         .fan-menu.is-open a:nth-child(7) { transition-delay: 0.28s; }
 
+        /* B2B Elevated Card Styling */
         .b2b-card {
             background: #ffffff;
             border: 1px solid #e2e8f0;
@@ -144,6 +144,7 @@
             box-shadow: 0 12px 26px -4px rgba(13, 54, 34, 0.10);
         }
 
+        /* Scroll Reveal Animation */
         .reveal {
             opacity: 0;
             transform: translateY(26px);
@@ -162,18 +163,21 @@
 </head>
 <body class="antialiased bg-white text-slate-800 flex flex-col min-h-screen">
 
-<!-- CLEAN WHITE HEADER -->
+<!-- CLEAN WHITE STICKY HEADER -->
 <header id="main-header" class="sticky top-0 left-0 w-full z-50 bg-white border-b border-slate-100 transition-all duration-300">
     <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex justify-between items-center relative">
         <a href="index.html" class="flex items-center gap-3">
-            <img src="file_0000000083188211be4abf4dc874088b.png" alt="Logo PT Integra Niaga Komoditas" class="w-10 h-10 sm:w-12 sm:h-12 object-contain">
+            <img src="file_0000000083188211be4abf4dc874088b.png" 
+                 onerror="this.style.display='none'"
+                 alt="Logo PT Integra Niaga Komoditas" 
+                 class="w-10 h-10 sm:w-12 sm:h-12 object-contain">
             <div>
                 <span class="block text-slate-900 font-extrabold text-sm sm:text-lg tracking-tight leading-tight">PT Integra Niaga Komoditas</span>
-                <span class="block text-slate-500 text-[11px] sm:text-xs font-medium tracking-wide">Indonesian Coconut Sugar Supplier</span>
+                <span class="block text-slate-500 text-[11px] sm:text-xs font-medium tracking-wide">Indonesian Agricultural Commodities Exporter</span>
             </div>
         </a>
 
-        <!-- Desktop Menu -->
+        <!-- Desktop Navigation -->
         <div class="hidden lg:flex items-center gap-7 text-xs font-bold tracking-wider uppercase">
             <a href="index.html" class="text-[#15603a] border-b-2 border-[#15603a] pb-1">HOME</a>
             <a href="about.html" class="text-slate-700 hover:text-[#15603a] transition">ABOUT US</a>
@@ -206,22 +210,17 @@
 
 <main class="flex-grow w-full">
 
-    <!-- FULL-BLEED HERO BANNER (PERSIS CONTOH DI HP & DESKTOP) -->
+    <!-- FULL-BLEED B2B HERO BANNER -->
     <section class="relative bg-[#0d3622] text-white overflow-hidden">
-        
-        <!-- Foto Full Background -->
-        <img src="image_78ef1c94.jpg" 
+        <img src="hero-sugar.jpg" 
              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=1600&q=90';" 
-             alt="Premium Organic Coconut Sugar in Wooden Bowls" 
+             alt="Premium Indonesian Pure Conventional Granulated Coconut Sugar" 
              class="absolute inset-0 w-full h-full object-cover object-right lg:object-center z-0">
         
-        <!-- Lapisan Gradasi Hijau Tua di Sisi Teks Kiri (Foto Kanan Tetap Jernih Alami) -->
         <div class="hero-natural-overlay absolute inset-0 z-10"></div>
 
-        <!-- Konten Teks Mengambang di Atas Banner -->
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-20 sm:py-20 lg:py-28 relative z-20">
-            <div class="max-w-xl space-y-5 reveal">
-                <!-- Badge Bendera Indonesia -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-24 sm:py-20 lg:py-28 relative z-20">
+            <div class="max-w-2xl space-y-5 reveal">
                 <div class="inline-flex items-center gap-2.5 bg-black/25 backdrop-blur-sm border border-white/20 px-3.5 py-1.5 rounded-full text-xs font-medium text-gray-100">
                     <span class="w-4 h-4 rounded-full overflow-hidden inline-flex flex-col border border-white/30 shrink-0">
                         <span class="w-full h-1/2 bg-red-600 block"></span>
@@ -230,26 +229,43 @@
                     <span>Authorized Indonesian Export Enterprise</span>
                 </div>
 
-                <h1 class="text-3xl sm:text-4xl lg:text-[44px] font-extrabold text-white leading-[1.18] tracking-tight drop-shadow-sm">
-                    Your Trusted Partner for Premium Organic Coconut Sugar from Central Java, Indonesia
+                <h1 class="text-3xl sm:text-5xl lg:text-[48px] font-extrabold text-white leading-[1.15] tracking-tight drop-shadow-sm">
+                    Pure Conventional <span class="text-[#f3c669]">Granulated Coconut Sugar</span> for Global B2B Markets
                 </h1>
 
-                <p class="text-gray-100 text-sm sm:text-base leading-relaxed drop-shadow-sm">
-                    We are a legally registered Indonesian export trading enterprise dedicated to connecting certified local suppliers in Central Java with the global B2B market. We ensure strict quality control, sustainable practices, and direct fair-trade sourcing.
+                <p class="text-gray-100 text-sm sm:text-base lg:text-lg leading-relaxed drop-shadow-sm max-w-xl">
+                    Connecting verified processing facilities in Central Java directly with international food manufacturers, ingredient importers, and wholesale distributors.
                 </p>
 
                 <div class="pt-2 flex flex-wrap items-center gap-3.5">
-                    <a href="products.html" class="bg-[#186a40] hover:bg-[#125231] text-white px-6 py-3 rounded-lg font-semibold text-sm shadow-lg transition duration-200">
-                        Explore Products
+                    <a href="contact.html" class="bg-[#186a40] hover:bg-[#125231] text-white px-6 py-3.5 rounded-xl font-bold text-sm shadow-lg transition duration-200 inline-flex items-center gap-2">
+                        <span>Request FCL / Bulk Quotation</span>
+                        <span>&rarr;</span>
                     </a>
-                    <a href="contact.html" class="bg-black/20 hover:bg-white/15 backdrop-blur-xs border border-white/50 text-white px-6 py-3 rounded-lg font-semibold text-sm transition duration-200">
-                        Contact Export Desk
+                    <a href="products.html" class="bg-black/25 hover:bg-white/15 backdrop-blur-xs border border-white/50 text-white px-6 py-3.5 rounded-xl font-semibold text-sm transition duration-200">
+                        Explore Technical Specs
                     </a>
+                </div>
+
+                <!-- Hero Key Metrics Strip -->
+                <div class="pt-6 grid grid-cols-3 gap-3 sm:gap-5 max-w-lg border-t border-white/15">
+                    <div>
+                        <span class="block text-xl sm:text-2xl font-extrabold text-[#f3c669]">&le; 2.0%</span>
+                        <span class="block text-[11px] sm:text-xs text-gray-200 font-medium">Max Moisture Spec</span>
+                    </div>
+                    <div>
+                        <span class="block text-xl sm:text-2xl font-extrabold text-[#f3c669]">100 MT</span>
+                        <span class="block text-[11px] sm:text-xs text-gray-200 font-medium">Monthly Capacity</span>
+                    </div>
+                    <div>
+                        <span class="block text-xl sm:text-2xl font-extrabold text-[#f3c669]">GI ~ 35</span>
+                        <span class="block text-[11px] sm:text-xs text-gray-200 font-medium">Low Glycemic Index</span>
+                    </div>
                 </div>
             </div>
         </div>
 
-        <!-- Lengkungan Wave Putih di Bawah Hero Banner -->
+        <!-- Bottom Curved Wave Divider -->
         <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none z-20">
             <svg class="relative block w-full h-8 sm:h-12" viewBox="0 0 1200 120" preserveAspectRatio="none">
                 <path d="M0,35 C380,115 740,-10 1200,55 L1200,120 L0,120 Z" fill="#ffffff"></path>
@@ -257,121 +273,283 @@
         </div>
     </section>
 
-    <!-- ASYMMETRIC B2B SECTION: PROFIL PERUSAHAAN + KARTU KEUNGGULAN -->
-    <section class="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-            
-            <!-- Kolom Kiri (7 Kolom): About Intro + 3 Kartu Keunggulan -->
-            <div class="lg:col-span-7 space-y-8 reveal">
-                <div class="space-y-4">
-                    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">
-                        About PT Integra Niaga Komoditas - Your Trusted Commercial Bridge for Premium Organic Commodities
-                    </h2>
-                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                        Headquartered in Pemalang, Central Java, <strong>PT Integra Niaga Komoditas</strong> operates as an authorized export trading enterprise specializing in unrefined, organic granulated coconut sugar. We manage an unbroken, fully traceable supply chain sourced directly from verified processing facilities.
+    <!-- SECTION 1: CORPORATE VALUE PROPOSITION & ORIGIN -->
+    <section class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-6 space-y-5 reveal">
+                <span class="text-xs bg-[#15603a]/10 text-[#15603a] font-bold px-3.5 py-1 rounded-full uppercase tracking-wider inline-block border border-[#15603a]/20">
+                    Central Java Origin &bull; B2B Export Partner
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+                    Your Commercial Bridge to Indonesian Coconut Sugar
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                    Headquartered in <strong>Pemalang, Central Java</strong>, <strong>PT Integra Niaga Komoditas</strong> eliminates multi-layered intermediary risks for international wholesale buyers. We specialize in the export of <strong>100% pure conventional granulated coconut sugar</strong> (<em>Cocos nucifera</em>) crafted from fresh coconut blossom nectar.
+                </p>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                    Every production batch is rigorously screened for uniform granulation (16–18 mesh), free-flowing texture, and strict moisture control (&le; 2.0%), ensuring reliable shelf stability and seamless industrial formulation upon arrival at your destination port.
+                </p>
+                <div class="pt-2 flex flex-wrap items-center gap-4">
+                    <a href="about.html" class="text-[#15603a] font-bold text-sm hover:underline inline-flex items-center gap-1.5">
+                        <span>Learn About Our Corporate Legality &amp; Mission</span>
+                        <span>&rarr;</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-6 reveal delay-1">
+                <div class="relative rounded-3xl overflow-hidden shadow-xl border border-slate-200 bg-slate-100">
+                    <img src="FB_IMG_1784100089910.jpg" 
+                         onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=1000&q=85';" 
+                         alt="Pure Conventional Granulated Coconut Sugar from Central Java" 
+                         class="w-full h-80 sm:h-96 object-cover">
+                    <div class="bg-[#0d3622] text-white p-5 sm:p-6 flex items-center justify-between gap-4">
+                        <div>
+                            <span class="block text-xs uppercase tracking-wider text-[#c89b3c] font-bold">100% Pure Conventional Coconut Sap</span>
+                            <span class="block text-sm sm:text-base font-bold text-white mt-0.5">Sulfite-Free &bull; Non-GMO &bull; Zero Cane Blending</span>
+                        </div>
+                        <span class="px-3 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs font-bold text-gray-100 shrink-0">
+                            Batch CoA Ready
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: WHY PARTNER WITH US (3 CORE PILLARS) -->
+    <section class="py-16 md:py-24 bg-[#f8faf9] border-y border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            <div class="text-center max-w-2xl mx-auto space-y-3 reveal">
+                <span class="text-xs bg-amber-50 text-[#9a7328] font-bold px-3.5 py-1 rounded-full uppercase tracking-wider border border-amber-200/80 inline-block">
+                    Export Assurance
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900">Why Global Buyers Partner With Us</h2>
+                <p class="text-slate-600 text-sm sm:text-base">Engineered to eliminate cargo caking, documentation delays, and seasonal supply bottlenecks.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+                <!-- Pillar 1 -->
+                <div class="b2b-card p-8 rounded-3xl space-y-4 border-t-4 border-[#15603a] reveal">
+                    <div class="w-12 h-12 rounded-2xl bg-[#15603a]/10 text-[#15603a] flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-slate-900">Strict Moisture Control (&le; 2.0%)</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Every lot undergoes pre-shipment digital moisture verification and is sealed inside food-grade PE liners to prevent caking and "container rain" during ocean transit.
                     </p>
-                    <div>
-                        <a href="about.html" class="text-[#15603a] font-bold text-sm hover:underline inline-flex items-center gap-1.5">
-                            Read Full Company Profile <span>&rarr;</span>
+                    <a href="quality.html" class="inline-block text-xs font-bold text-[#15603a] hover:underline pt-1">Inspect Quality Protocols &rarr;</a>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="b2b-card p-8 rounded-3xl space-y-4 border-t-4 border-[#c89b3c] reveal delay-1">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-50 text-[#9a7328] flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-slate-900">Food Safety Facility Curation</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        We consolidate supply strictly from verified Central Java processing facilities compliant with HACCP, GMP, Halal, and U.S. FDA food safety standards.
+                    </p>
+                    <a href="products.html" class="inline-block text-xs font-bold text-[#15603a] hover:underline pt-1">View Product &amp; Standards &rarr;</a>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="b2b-card p-8 rounded-3xl space-y-4 border-t-4 border-[#15603a] reveal delay-2">
+                    <div class="w-12 h-12 rounded-2xl bg-[#15603a]/10 text-[#15603a] flex items-center justify-center">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-slate-900">Scalable FCL Supply &amp; Logistics</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Monthly supply capability up to 100 MT with flexible 25 kg kraft paper bags or 20/25 kg cartons, floor-loaded or ISPM-15 palletized via Semarang &amp; Jakarta ports.
+                    </p>
+                    <a href="packaging.html" class="inline-block text-xs font-bold text-[#15603a] hover:underline pt-1">Explore Packaging &amp; Loadability &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: PRODUCT GRADES & EXPORT SPECIFICATIONS OVERVIEW -->
+    <section class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 pb-6 reveal">
+            <div class="space-y-2 max-w-2xl">
+                <span class="text-xs bg-[#15603a]/10 text-[#15603a] font-bold px-3.5 py-1 rounded-full uppercase tracking-wider inline-block border border-[#15603a]/20">
+                    Granulation &amp; Roast Lineup
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900">Available Coconut Sugar Grades</h2>
+            </div>
+            <a href="products.html" class="text-sm font-bold text-[#15603a] hover:underline shrink-0">Full Technical Specification Sheet &rarr;</a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="b2b-card p-7 rounded-3xl space-y-4 reveal border-t-4 border-[#15603a]">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-bold uppercase tracking-wider bg-[#15603a]/10 text-[#15603a] px-3 py-1 rounded-full">Standard Export</span>
+                    <span class="text-xs font-extrabold text-slate-500">16 – 18 Mesh</span>
+                </div>
+                <h3 class="text-xl font-extrabold text-slate-900">Fine Granulated Grade</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    100% pure unrefined coconut palm sugar with uniform, free-flowing golden-brown granules for bakeries, beverage blenders, sauces, and wholesale distribution.
+                </p>
+                <div class="pt-3 border-t border-slate-100 flex justify-between text-xs text-slate-500 font-semibold">
+                    <span>Moisture: &le; 2.0%</span>
+                    <span>Capacity: 100 MT/mo</span>
+                </div>
+            </div>
+
+            <div class="b2b-card p-7 rounded-3xl space-y-4 reveal delay-1 border-t-4 border-[#c89b3c]">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-bold uppercase tracking-wider bg-amber-50 text-[#9a7328] px-3 py-1 rounded-full">Industrial Grade</span>
+                    <span class="text-xs font-extrabold text-slate-500">20+ Mesh</span>
+                </div>
+                <h3 class="text-xl font-extrabold text-slate-900">Ultra-Fine Powdered Grade</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Micro-sifted coconut sugar engineered for rapid dissolution in chocolate tempering, dry bakery mixes, confectionery, and dairy alternatives.
+                </p>
+                <div class="pt-3 border-t border-slate-100 flex justify-between text-xs text-slate-500 font-semibold">
+                    <span>Moisture: &le; 2.0%</span>
+                    <span>Shelf Life: 24 Months</span>
+                </div>
+            </div>
+
+            <div class="b2b-card p-7 rounded-3xl space-y-4 reveal delay-2 border-t-4 border-slate-800">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-bold uppercase tracking-wider bg-slate-100 text-slate-700 px-3 py-1 rounded-full">Custom Spec</span>
+                    <span class="text-xs font-extrabold text-slate-500">14 – 24 Mesh</span>
+                </div>
+                <h3 class="text-xl font-extrabold text-slate-900">Custom OEM / Factory Spec</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Tailored granulation sizing and controlled caramelization shade (Light, Medium, or Dark Roast) produced on demand to match your R&amp;D formulation.
+                </p>
+                <div class="pt-3 border-t border-slate-100 flex justify-between text-xs text-slate-500 font-semibold">
+                    <span>Moisture: &le; 2.0%</span>
+                    <span>FCL / OEM Bulk</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: PACKAGING & CONTAINER LOADABILITY HIGHLIGHT -->
+    <section class="py-16 md:py-24 bg-[#0d3622] text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-6 space-y-5 reveal">
+                    <span class="text-xs bg-white/10 text-[#f3c669] font-bold px-3.5 py-1 rounded-full uppercase tracking-wider border border-white/15 inline-block">
+                        Export Logistics &amp; Stuffing
+                    </span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-white leading-tight">
+                        Hermetic Bulk Packaging &amp; Container Optimization
+                    </h2>
+                    <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
+                        Packed in <strong>25 kg multi-wall kraft paper bags</strong> or <strong>20/25 kg master cartons</strong> with heat-sealed food-grade PE moisture barrier liners, protected with container desiccants for long-distance ocean freight.
+                    </p>
+                    <div class="pt-2 flex flex-wrap gap-3.5">
+                        <a href="packaging.html" class="bg-[#186a40] hover:bg-[#125231] text-white px-6 py-3 rounded-xl font-bold text-sm transition">
+                            View Packaging &amp; Container Guide &rarr;
+                        </a>
+                        <a href="contact.html" class="bg-white/10 hover:bg-white/20 border border-white/25 text-white px-6 py-3 rounded-xl font-semibold text-sm transition">
+                            Request Sample Dispatch
                         </a>
                     </div>
                 </div>
 
-                <!-- 3 Kartu Keunggulan Utama -->
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-1">
-                    <div class="b2b-card p-5 rounded-2xl text-center space-y-2.5 reveal delay-1">
-                        <div class="w-8 h-8 mx-auto rounded-full bg-amber-50 border border-amber-200/80 flex items-center justify-center text-[#9a7328]">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                        </div>
-                        <h3 class="font-bold text-slate-900 text-sm">Strict Moisture Control</h3>
-                        <p class="text-slate-500 text-xs leading-relaxed">Maximum moisture strictly controlled at &le; 2.0%.</p>
+                <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4 reveal delay-1">
+                    <div class="bg-white/5 border border-white/15 p-6 rounded-2xl space-y-1.5">
+                        <span class="text-xs font-bold uppercase tracking-wider text-[#f3c669]">20ft Standard FCL</span>
+                        <div class="text-2xl font-extrabold text-white">18.0 – 20.0 MT</div>
+                        <p class="text-xs text-gray-300">Floor-loaded (720–800 units &times; 25 kg) &bull; 15–16 MT ISPM-15 Palletized</p>
                     </div>
-
-                    <div class="b2b-card p-5 rounded-2xl text-center space-y-2.5 reveal delay-2">
-                        <div class="w-8 h-8 mx-auto rounded-full bg-amber-50 border border-amber-200/80 flex items-center justify-center text-[#9a7328]">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                        </div>
-                        <h3 class="font-bold text-slate-900 text-sm">Certified Supplier Network</h3>
-                        <p class="text-slate-500 text-xs leading-relaxed">Curated exclusively from verified processing units across Central Java.</p>
+                    <div class="bg-white/5 border border-white/15 p-6 rounded-2xl space-y-1.5">
+                        <span class="text-xs font-bold uppercase tracking-wider text-[#f3c669]">40ft High Cube (HC)</span>
+                        <div class="text-2xl font-extrabold text-white">24.0 – 27.0 MT</div>
+                        <p class="text-xs text-gray-300">960–1,080 units (25 kg) &bull; Floor-loaded or ISPM-15 Palletized</p>
                     </div>
-
-                    <div class="b2b-card p-5 rounded-2xl text-center space-y-2.5 reveal delay-3">
-                        <div class="w-8 h-8 mx-auto rounded-full bg-amber-50 border border-amber-200/80 flex items-center justify-center text-[#9a7328]">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                        </div>
-                        <h3 class="font-bold text-slate-900 text-sm">Low Glycemic Index</h3>
-                        <p class="text-slate-500 text-xs leading-relaxed">Natural low GI (approx. 35) with retained volcanic trace minerals.</p>
+                    <div class="bg-white/5 border border-white/15 p-6 rounded-2xl space-y-1.5">
+                        <span class="text-xs font-bold uppercase tracking-wider text-[#f3c669]">Port of Loading</span>
+                        <div class="text-lg font-extrabold text-white">Semarang / Jakarta</div>
+                        <p class="text-xs text-gray-300">Tanjung Emas &amp; Tanjung Priok international container terminals</p>
+                    </div>
+                    <div class="bg-white/5 border border-white/15 p-6 rounded-2xl space-y-1.5">
+                        <span class="text-xs font-bold uppercase tracking-wider text-[#f3c669]">Export Documentation</span>
+                        <div class="text-lg font-extrabold text-white">Full Customs Set</div>
+                        <p class="text-xs text-gray-300">Batch CoA, COO, Phytosanitary &amp; Health Certificates</p>
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <!-- Kolom Kanan (5 Kolom): Core Export Highlights + Why Partner With Us -->
-            <div class="lg:col-span-5 space-y-9 reveal delay-1">
-                
-                <!-- Blok 1: Core Export Highlights -->
-                <div class="space-y-4">
-                    <h3 class="text-lg font-extrabold text-slate-900 text-center">Core Export Highlights</h3>
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                        <div class="b2b-card p-4 rounded-xl text-center space-y-2">
-                            <div class="w-7 h-7 mx-auto rounded-full bg-amber-50 border border-amber-200/80 flex items-center justify-center text-[#9a7328]">
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                            </div>
-                            <h4 class="font-bold text-slate-900 text-xs leading-snug">Strict Moisture Control</h4>
-                            <p class="text-slate-500 text-[11px] leading-normal">Maximum moisture strictly controlled at &le; 2.0%.</p>
-                        </div>
-
-                        <div class="b2b-card p-4 rounded-xl text-center space-y-2">
-                            <div class="w-7 h-7 mx-auto rounded-full bg-amber-50 border border-amber-200/80 flex items-center justify-center text-[#9a7328]">
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                            </div>
-                            <h4 class="font-bold text-slate-900 text-xs leading-snug">Certified Supplier Network</h4>
-                            <p class="text-slate-500 text-[11px] leading-normal">Verified processing units across Central Java.</p>
-                        </div>
-
-                        <div class="b2b-card p-4 rounded-xl text-center space-y-2">
-                            <div class="w-7 h-7 mx-auto rounded-full bg-amber-50 border border-amber-200/80 flex items-center justify-center text-[#9a7328]">
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                            </div>
-                            <h4 class="font-bold text-slate-900 text-xs leading-snug">Low Glycemic Index</h4>
-                            <p class="text-slate-500 text-[11px] leading-normal">Natural low GI (approx. 35) with volcanic minerals.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Blok 2: Why Partner With Us? -->
-                <div class="space-y-4">
-                    <h3 class="text-lg font-extrabold text-slate-900 text-center">Why Partner With Us?</h3>
-                    <div class="b2b-card rounded-2xl overflow-hidden grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-slate-200">
-                        
-                        <div class="p-4 text-center space-y-2">
-                            <div class="w-8 h-8 mx-auto text-[#15603a] flex items-center justify-center">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3.6 9h16.8M3.6 15h16.8M11.5 3a17 17 0 0 0 0 18M12.5 3a17 17 0 0 1 0 18"></path></svg>
-                            </div>
-                            <h4 class="font-bold text-slate-900 text-xs">Global Export Ready</h4>
-                            <p class="text-slate-500 text-[11px] leading-relaxed">We handle comprehensive export documentation, ensuring smooth customs clearance and timely global logistics for wholesale buyers.</p>
-                        </div>
-
-                        <div class="p-4 text-center space-y-2">
-                            <div class="w-8 h-8 mx-auto text-[#15603a] flex items-center justify-center">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01"></path></svg>
-                            </div>
-                            <h4 class="font-bold text-slate-900 text-xs">Scalable Volume</h4>
-                            <p class="text-slate-500 text-[11px] leading-relaxed">Consistent supply capability up to 100 MT/month to meet industrial manufacturing, commercial food production, or wholesale demands.</p>
-                        </div>
-
-                        <div class="p-4 text-center space-y-2">
-                            <div class="w-8 h-8 mx-auto text-[#15603a] flex items-center justify-center">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
-                            </div>
-                            <h4 class="font-bold text-slate-900 text-xs">Uncompromised Purity</h4>
-                            <p class="text-slate-500 text-[11px] leading-relaxed">100% pure organic sap without additives. Rigorous quality control checks before every shipment to maintain strict standards.</p>
-                        </div>
-
-                    </div>
-                </div>
-
+    <!-- SECTION 5: LATEST EXPORT INSIGHTS & KNOWLEDGE HUB -->
+    <section class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-200 pb-6 reveal">
+            <div class="space-y-2">
+                <span class="text-xs bg-[#15603a]/10 text-[#15603a] font-bold px-3.5 py-1 rounded-full uppercase tracking-wider inline-block border border-[#15603a]/20">
+                    B2B Knowledge Hub
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900">Export Insights &amp; Technical Briefings</h2>
             </div>
+            <a href="blog.html" class="text-sm font-bold text-[#15603a] hover:underline shrink-0">Read All Technical Guides &rarr;</a>
+        </div>
 
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+            <article class="b2b-card p-7 rounded-3xl flex flex-col justify-between space-y-4 reveal">
+                <div class="space-y-3">
+                    <span class="text-[11px] font-bold uppercase tracking-wider bg-[#15603a]/10 text-[#15603a] px-3 py-1 rounded-full inline-block">Quality Control</span>
+                    <h3 class="text-lg font-extrabold text-slate-900 leading-snug">
+                        <a href="artikel-moisture.html" class="hover:text-[#15603a] transition">Why Moisture Max 2.0% is Crucial for Coconut Sugar Exporting</a>
+                    </h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                        How strict moisture regulation prevents caking, "container rain" condensation, and customs rejection during ocean transit.
+                    </p>
+                </div>
+                <a href="artikel-moisture.html" class="text-xs font-bold text-[#15603a] hover:underline pt-2 border-t border-slate-100">Read Technical Guide &rarr;</a>
+            </article>
+
+            <article class="b2b-card p-7 rounded-3xl flex flex-col justify-between space-y-4 reveal delay-1">
+                <div class="space-y-3">
+                    <span class="text-[11px] font-bold uppercase tracking-wider bg-amber-50 text-[#9a7328] px-3 py-1 rounded-full inline-block">Supply Chain</span>
+                    <h3 class="text-lg font-extrabold text-slate-900 leading-snug">
+                        <a href="artikel-supply.html" class="hover:text-[#15603a] transition">Bridging Verified Indonesian Producers to Global B2B Markets</a>
+                    </h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                        An inside look at how we consolidate yields from food-safety compliant processing centers across Central Java for scalable fulfillment.
+                    </p>
+                </div>
+                <a href="artikel-supply.html" class="text-xs font-bold text-[#15603a] hover:underline pt-2 border-t border-slate-100">Read Technical Guide &rarr;</a>
+            </article>
+
+            <article class="b2b-card p-7 rounded-3xl flex flex-col justify-between space-y-4 reveal delay-2">
+                <div class="space-y-3">
+                    <span class="text-[11px] font-bold uppercase tracking-wider bg-[#15603a]/10 text-[#15603a] px-3 py-1 rounded-full inline-block">Market Intelligence</span>
+                    <h3 class="text-lg font-extrabold text-slate-900 leading-snug">
+                        <a href="artikel-global-market.html" class="hover:text-[#15603a] transition">Global Export Market Trends &amp; Bulk Import Demands</a>
+                    </h3>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                        Key compliance benchmarks and import growth across North America, Europe, the Middle East, and Asia Pacific markets.
+                    </p>
+                </div>
+                <a href="artikel-global-market.html" class="text-xs font-bold text-[#15603a] hover:underline pt-2 border-t border-slate-100">Read Technical Guide &rarr;</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- SECTION 6: DIRECT EXPORT DESK CTA BANNER -->
+    <section class="pb-16 md:pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="bg-[#f8faf9] border border-slate-200 rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8 shadow-sm reveal">
+            <div class="space-y-2.5 max-w-2xl">
+                <span class="text-xs font-bold uppercase tracking-wider text-[#15603a]">Direct Export Desk &bull; Pemalang, Central Java</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Ready to Source Bulk Conventional Coconut Sugar?</h2>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                    Request FOB/CIF container quotations, batch Certificate of Analysis (CoA), or R&amp;D evaluation samples directly from our export team.
+                </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-3.5 shrink-0">
+                <a href="contact.html" class="bg-[#15603a] hover:bg-[#0f472b] text-white px-6 py-3.5 rounded-xl font-bold text-sm shadow-md transition">
+                    Submit Formal RFQ &rarr;
+                </a>
+                <a href="https://wa.me/628817941803?text=Hello%20PT%20Integra%20Niaga%20Komoditas,%20I%20would%20like%20to%20inquire%20about%20wholesale%20pure%20conventional%20coconut%20sugar." target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 px-6 py-3.5 rounded-xl font-bold text-sm transition">
+                    WhatsApp Export Desk
+                </a>
+            </div>
         </div>
     </section>
 
@@ -383,14 +561,13 @@
         <div class="space-y-1.5 max-w-md">
             <h3 class="font-bold text-base sm:text-lg text-[#c89b3c]">PT Integra Niaga Komoditas</h3>
             <p class="text-gray-300 text-xs sm:text-sm leading-relaxed">
-                Professional export trading enterprise connecting verified Indonesian certified suppliers with global B2B markets for pure organic coconut sugar.
+                Professional export trading enterprise connecting verified Indonesian producers with global B2B markets for 100% pure conventional granulated coconut sugar.
             </p>
         </div>
         <div class="text-gray-300 text-xs sm:text-sm space-y-1 md:text-right">
             <p><strong>Office Address:</strong> Pemalang, Central Java, Indonesia</p>
             <p><strong>Official Email:</strong> info@integraniaga.online</p>
             <p class="text-xs text-gray-400 pt-1"><a href="about.html#legality" class="text-[#c89b3c] hover:underline">View Corporate Legality &amp; Registration &rarr;</a></p>
-            <p class="text-xs text-gray-400 pt-0.5"><a href="https://www.linkedin.com/company/pt-integra-niaga-komoditas" target="_blank" rel="noopener noreferrer" class="text-[#c89b3c] hover:underline">Connect on LinkedIn &rarr;</a></p>
         </div>
     </div>
     <div class="max-w-7xl mx-auto pt-6 text-center text-gray-400 text-xs">
