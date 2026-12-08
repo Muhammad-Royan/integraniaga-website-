@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Why Moisture Max 2.0% is Crucial for Coconut Sugar Export | PT Integra Niaga Komoditas</title>
+    <title>Why Moisture Max 2.0% is Crucial for Coconut Sugar Exporting | PT Integra Niaga Komoditas</title>
     <meta name="description" content="Comprehensive technical guide on why strict maximum moisture regulation of 2.0% prevents caking, microbial growth, and cargo rejection during international maritime shipping.">
     
     <!-- CANONICAL LINK SPESIFIK UNTUK ARTIKEL INI -->
@@ -30,16 +30,20 @@
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <link rel="stylesheet" href="style.css?v=6.0">
     <style>
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        html, body {
+            max-width: 100%;
             overflow-x: hidden;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             background-color: #ffffff;
             color: #1e293b;
+        }
+        main, section, article, .prose {
+            max-width: 100%;
         }
         .prose p, .prose h3, .prose h4, h1 { word-wrap: break-word; overflow-wrap: break-word; }
 
         /* =========================================================
-           ANIMASI MENU MOBILE "KIPAS MEKAR" (ORIGIN SCALE-POP)
+           ANIMASI MENU MOBILE "KIPAS MEKAR" (RADIAL FAN UNFOLD)
            ========================================================= */
         .hamburger-line {
             transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.25s ease;
@@ -57,43 +61,37 @@
         }
 
         .fan-menu {
-            transform-origin: top right;
+            transform-origin: 92% 0%;
             opacity: 0;
-            transform: scale(0.35) translateY(-10px);
+            transform: perspective(600px) rotate(-14deg) scale(0.15);
             visibility: hidden;
             pointer-events: none;
-            transition: transform 0.42s cubic-bezier(0.34, 1.56, 0.64, 1),
+            transition: transform 0.45s cubic-bezier(0.22, 1.35, 0.36, 1),
                         opacity 0.28s ease,
                         visibility 0.35s;
         }
         .fan-menu.is-open {
             opacity: 1;
-            transform: scale(1) translateY(0);
+            transform: perspective(600px) rotate(0deg) scale(1);
             visibility: visible;
             pointer-events: auto;
         }
         .fan-menu a {
             opacity: 0;
-            transform: translateX(12px);
+            transform: translateX(14px) rotate(-2deg);
             transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), color 0.2s ease, background-color 0.2s ease;
         }
         .fan-menu.is-open a {
             opacity: 1;
-            transform: translateX(0);
+            transform: translateX(0) rotate(0deg);
         }
-        .fan-menu.is-open a:nth-child(1) { transition-delay: 0.05s; }
-        .fan-menu.is-open a:nth-child(2) { transition-delay: 0.09s; }
-        .fan-menu.is-open a:nth-child(3) { transition-delay: 0.13s; }
-        .fan-menu.is-open a:nth-child(4) { transition-delay: 0.17s; }
-        .fan-menu.is-open a:nth-child(5) { transition-delay: 0.21s; }
-        .fan-menu.is-open a:nth-child(6) { transition-delay: 0.25s; }
-        .fan-menu.is-open a:nth-child(7) { transition-delay: 0.29s; }
-
-        .b2b-card {
-            background: #ffffff;
-            border: 1px solid #e2e8f0;
-            box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
-        }
+        .fan-menu.is-open a:nth-child(1) { transition-delay: 0.04s; }
+        .fan-menu.is-open a:nth-child(2) { transition-delay: 0.08s; }
+        .fan-menu.is-open a:nth-child(3) { transition-delay: 0.12s; }
+        .fan-menu.is-open a:nth-child(4) { transition-delay: 0.16s; }
+        .fan-menu.is-open a:nth-child(5) { transition-delay: 0.20s; }
+        .fan-menu.is-open a:nth-child(6) { transition-delay: 0.24s; }
+        .fan-menu.is-open a:nth-child(7) { transition-delay: 0.28s; }
 
         .reveal {
             opacity: 0;
@@ -111,13 +109,13 @@
 <body class="antialiased bg-white text-slate-800 flex flex-col min-h-screen">
 
 <!-- CLEAN WHITE HEADER -->
-<header id="main-header" class="sticky top-0 left-0 w-full z-40 bg-white border-b border-slate-100 transition-all duration-300">
+<header id="main-header" class="sticky top-0 left-0 w-full z-50 bg-white border-b border-slate-100 transition-all duration-300">
     <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex justify-between items-center relative">
         <a href="index.html" class="flex items-center gap-3">
             <img src="file_0000000083188211be4abf4dc874088b.png" alt="Logo PT Integra Niaga Komoditas" class="w-10 h-10 sm:w-12 sm:h-12 object-contain">
             <div>
                 <span class="block text-slate-900 font-extrabold text-sm sm:text-lg tracking-tight leading-tight">PT Integra Niaga Komoditas</span>
-                <span class="block text-slate-500 text-[11px] sm:text-xs font-medium tracking-wide">Indonesian Coconut Sugar Supplier</span>
+                <span class="block text-slate-500 text-[11px] sm:text-xs font-medium tracking-wide">Indonesian Agricultural Commodities Exporter</span>
             </div>
         </a>
 
@@ -132,14 +130,14 @@
             <a href="contact.html" class="text-slate-700 hover:text-[#15603a] transition">CONTACT</a>
         </div>
 
-        <!-- Mobile Hamburger Button (Animasi Garis -> X) -->
+        <!-- Mobile Hamburger Button -->
         <button id="menu-btn" class="lg:hidden text-slate-800 flex flex-col justify-between w-6 h-5 focus:outline-none cursor-pointer relative z-50" aria-label="Toggle Menu" aria-expanded="false">
             <span class="hamburger-line line-1 w-full h-0.5 bg-slate-800 rounded"></span>
             <span class="hamburger-line line-2 w-full h-0.5 bg-slate-800 rounded"></span>
             <span class="hamburger-line line-3 w-full h-0.5 bg-slate-800 rounded"></span>
         </button>
 
-        <!-- Mobile Dropdown Menu (Animasi Kipas Mekar dari Pojok Kanan Atas) -->
+        <!-- Mobile Dropdown Menu -->
         <div id="mobile-menu" class="fan-menu lg:hidden absolute top-full right-4 mt-2 w-64 bg-white shadow-2xl rounded-2xl border border-slate-200/90 flex flex-col py-3 px-4 z-50 text-xs font-bold tracking-wider uppercase">
             <a href="index.html" class="py-3 px-2 rounded-lg text-slate-700 hover:text-[#15603a] hover:bg-slate-50 border-b border-slate-100">HOME</a>
             <a href="about.html" class="py-3 px-2 rounded-lg text-slate-700 hover:text-[#15603a] hover:bg-slate-50 border-b border-slate-100">ABOUT US</a>
@@ -152,7 +150,7 @@
     </nav>
 </header>
 
-<main class="flex-grow py-12 sm:py-16 md:py-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto space-y-8 sm:space-y-10">
+<main class="flex-grow w-full py-12 sm:py-16 md:py-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto space-y-8 sm:space-y-10 overflow-x-hidden">
     
     <!-- ARTICLE HEADER -->
     <div class="space-y-4 reveal">
@@ -175,26 +173,26 @@
 
     <!-- HERO IMAGE -->
     <div class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-200 bg-slate-100 reveal">
-        <img src="image_99f2142f.jpg" 
-             onerror="this.onerror=null; this.src='quality-inspection.jpg';" 
-             alt="Moisture Control and Laboratory Testing of Organic Coconut Sugar" 
+        <img src="foto-moisture-laboratorium.jpg" 
+             onerror="this.onerror=null; this.src='image_99f2142f.jpg';" 
+             alt="Moisture Control and Laboratory Testing of Pure Conventional Coconut Sugar" 
              class="w-full h-60 sm:h-80 md:h-[420px] object-cover">
     </div>
 
     <!-- ARTICLE BODY -->
     <div class="prose max-w-none text-slate-700 space-y-6 sm:space-y-7 leading-relaxed text-sm sm:text-base md:text-[17px] reveal">
         <p>
-            In the highly specialized realm of international B2B agricultural commodity trade, the difference between a successful, recurring multi-container export contract and a total cargo rejection often hinges on a single technical parameter: <strong class="text-slate-900">moisture content</strong>. At <strong class="text-slate-900">PT Integra Niaga Komoditas</strong>, our quality assurance protocols mandate a strict, unyielding maximum moisture threshold of <strong class="text-[#15603a]">2.0%</strong> for every single batch of organic granulated coconut sugar (gula semut) dispatched to our global wholesale partners.
+            In the highly specialized realm of international B2B agricultural commodity trade, the difference between a successful, recurring multi-container export contract and a total cargo rejection often hinges on a single technical parameter: <strong class="text-slate-900">moisture content</strong>. At <strong class="text-slate-900">PT Integra Niaga Komoditas</strong>, our quality assurance protocols mandate a strict, unyielding maximum moisture threshold of <strong class="text-[#15603a]">2.0%</strong> for every single batch of 100% pure conventional granulated coconut sugar (<em>gula semut kelapa murni</em>) dispatched to our global wholesale partners.
         </p>
 
         <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 pt-3">1. The Inherent Hygroscopic Nature of Coconut Sugar</h3>
         <p>
-            Organic coconut sugar is naturally hygroscopic, meaning it possesses a high molecular affinity to absorb water vapor from its surrounding atmosphere. Consisting primarily of sucrose (70–79%) alongside invert sugars like glucose and fructose, it is far more sensitive to relative humidity changes than highly refined white cane sugar. Without proper processing and drying, the granules will act like tiny sponges during transit.
+            Pure conventional coconut sugar is naturally hygroscopic, meaning it possesses a high molecular affinity to absorb water vapor from its surrounding atmosphere. Consisting primarily of unrefined sucrose (78–85%) alongside natural invert sugars like glucose and fructose, it is far more sensitive to relative humidity changes than highly refined white cane sugar. Without precision thermal drying and mechanical conditioning, the granules act like microscopic sponges during maritime transit.
         </p>
 
         <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 pt-3">2. The Danger of "Container Rain" During Ocean Transit</h3>
         <p>
-            When a Full Container Load (FCL) embarks on an ocean voyage—crossing tropical ports in Central Java through equatorial ocean lanes to temperate destination ports in Europe or North America—the micro-environment inside the steel container experiences extreme thermal cycling. Daytime heating and night-time cooling cause the air inside the container to cycle through dew point transitions. This creates condensation on the container ceiling, a phenomenon known in maritime freight as <em>"container rain"</em> or <em>cargo sweat</em>. If the sugar's internal moisture is already high, this external humidity accelerates the degradation process.
+            When a Full Container Load (FCL) embarks on an ocean voyage—crossing tropical ports in Central Java through equatorial ocean lanes to destination ports in Asia Pacific, the Middle East, Europe, or North America—the micro-environment inside the steel container experiences extreme thermal cycling. Daytime heating and night-time cooling cause the air inside the container to cycle through dew point transitions. This creates condensation on the container ceiling, a phenomenon known in maritime freight as <em>"container rain"</em> or <em>cargo sweat</em>. If the sugar's internal moisture is already elevated, this external humidity accelerates rapid degradation.
         </p>
 
         <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 pt-3">3. Physical Degradation: Caking and Agglomeration</h3>
@@ -203,10 +201,10 @@
         </p>
 
         <!-- TECHNICAL COMPARISON TABLE -->
-        <div class="my-8 space-y-3 reveal">
+        <div class="my-8 space-y-3 reveal w-full">
             <h4 class="text-lg sm:text-xl font-extrabold text-slate-900">Technical Impact Analysis: Moisture Level vs. Transit Stability</h4>
-            <div class="overflow-x-auto shadow-md rounded-2xl border border-slate-200">
-                <table class="min-w-full border-collapse bg-white text-left text-xs sm:text-sm md:text-base">
+            <div class="w-full max-w-[calc(100vw-2rem)] sm:max-w-full overflow-x-auto shadow-md rounded-2xl border border-slate-200">
+                <table class="w-full min-w-[540px] border-collapse bg-white text-left text-xs sm:text-sm md:text-base">
                     <thead>
                         <tr class="bg-[#0d3622] text-white">
                             <th class="p-3.5 sm:p-4 font-semibold">Parameter / Aspect</th>
@@ -217,7 +215,7 @@
                     <tbody class="divide-y divide-slate-200">
                         <tr class="bg-white">
                             <td class="p-3.5 sm:p-4 font-bold text-slate-900">Physical Granule State</td>
-                            <td class="p-3.5 sm:p-4 text-slate-700">Free-flowing, uniform fine granules (16-18 mesh)</td>
+                            <td class="p-3.5 sm:p-4 text-slate-700">Free-flowing, uniform fine granules (16–18 mesh)</td>
                             <td class="p-3.5 sm:p-4 text-slate-700">Severe caking, hardening, and solid block formation</td>
                         </tr>
                         <tr class="bg-[#f8faf9]">
@@ -227,7 +225,7 @@
                         </tr>
                         <tr class="bg-white">
                             <td class="p-3.5 sm:p-4 font-bold text-slate-900">Microbiological Integrity</td>
-                            <td class="p-3.5 sm:p-4 text-slate-700">Sterile, zero mold, yeast, or fermentation growth</td>
+                            <td class="p-3.5 sm:p-4 text-slate-700">Hygienic, zero mold, yeast, or fermentation growth</td>
                             <td class="p-3.5 sm:p-4 text-slate-700">High susceptibility to osmophilic yeast &amp; fermentation</td>
                         </tr>
                         <tr class="bg-[#f8faf9]">
@@ -247,7 +245,7 @@
 
         <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 pt-3">5. Customs Rejections and Port Health Regulations</h3>
         <p>
-            Global food safety authorities, including the US FDA and European EFSA, mandate strict microbiological thresholds for imported sweeteners. Cargoes displaying signs of fermentation, elevated moisture, or mold growth are flagged during routine customs sampling. This leads to mandatory quarantine holds, expensive irradiation treatments, or total cargo destruction at the importer's expense.
+            Global food safety authorities, including the US FDA and European EFSA, mandate strict microbiological thresholds for imported sweeteners. Cargoes displaying signs of fermentation, elevated moisture, or mold growth are flagged during routine customs sampling. This leads to mandatory quarantine holds, expensive reconditioning treatments, or total cargo rejection at the importer's expense.
         </p>
 
         <div class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-slate-200 bg-slate-100 my-8 reveal">
@@ -262,17 +260,17 @@
             To completely eliminate moisture-related risks for our international buyers, <strong class="text-slate-900">PT Integra Niaga Komoditas</strong> operates a comprehensive quality mitigation framework:
         </p>
         <ul class="list-disc pl-5 sm:pl-6 space-y-3">
-            <li><strong class="text-slate-900">Curation of Verified Partners:</strong> We partner exclusively with established, export-ready processing facilities in Central Java utilizing controlled thermal evaporation.</li>
-            <li><strong class="text-slate-900">Calibrated Testing:</strong> Prior to bagging, lot samples are rigorously tested using digital halogen moisture analyzers to verify the &le; 2.0% limit.</li>
-            <li><strong class="text-slate-900">Hermetic Barrier Packaging:</strong> Every batch is enclosed in a food-grade, heat-sealed Polyethylene (PE) inner liner inside durable Kraft bags or carton boxes to seal out external humidity.</li>
-            <li><strong class="text-slate-900">Container Desiccant Protection:</strong> Industrial-grade desiccant bags are installed along container walls during stuffing to absorb airborne ambient condensation during transit.</li>
+            <li><strong class="text-slate-900">Curation of Verified Partners:</strong> We partner exclusively with established, food-safety compliant processing facilities in Central Java utilizing controlled thermal evaporation and stainless-steel mechanical sieving.</li>
+            <li><strong class="text-slate-900">Calibrated Testing:</strong> Prior to bagging, lot samples are rigorously tested using digital halogen moisture analyzers to verify the &le; 2.0% limit, backed by a batch Certificate of Analysis (CoA).</li>
+            <li><strong class="text-slate-900">Hermetic Barrier Packaging:</strong> Every batch is enclosed in a food-grade, heat-sealed Polyethylene (PE) inner liner inside durable 25 kg multi-wall Kraft bags or 20/25 kg export carton boxes to seal out external humidity.</li>
+            <li><strong class="text-slate-900">Container Desiccant Protection:</strong> Industrial-grade desiccant bags and kraft paper wall liners are installed inside containers during stuffing to absorb airborne ambient condensation during transit.</li>
         </ul>
         <p class="pt-2">
-            By enforcing these strict moisture control standards, we provide global B2B buyers with complete assurance: your bulk organic coconut sugar will arrive free-flowing, pristine, and ready for industrial integration.
+            By enforcing these strict moisture control standards, we provide global B2B buyers with complete assurance: your bulk pure conventional coconut sugar will arrive free-flowing, pristine, and ready for industrial integration.
         </p>
     </div>
 
-    <!-- CLEAN B2B CALL-TO-ACTION CARD (PENGGANTI FORM PANJANG) -->
+    <!-- CLEAN B2B CALL-TO-ACTION CARD -->
     <div class="bg-[#0d3622] text-white p-8 sm:p-10 rounded-3xl shadow-xl mt-12 sm:mt-16 reveal">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div class="space-y-2 max-w-xl">
@@ -281,7 +279,7 @@
                 </span>
                 <h3 class="text-xl sm:text-2xl font-extrabold text-white">Need Batch CoA or Wholesale Pricing?</h3>
                 <p class="text-gray-300 text-xs sm:text-sm leading-relaxed">
-                    Connect directly with our export desk in Central Java for moisture laboratory reports, FOB/CIF quotations, and sample dispatch.
+                    Connect directly with our export desk in Central Java for moisture laboratory reports, FOB/CIF quotations, and R&amp;D sample dispatch.
                 </p>
             </div>
             <div class="flex flex-wrap items-center gap-3 shrink-0">
@@ -303,7 +301,7 @@
         <div class="space-y-1.5 max-w-md">
             <h3 class="font-bold text-base sm:text-lg text-[#c89b3c]">PT Integra Niaga Komoditas</h3>
             <p class="text-gray-300 text-xs sm:text-sm leading-relaxed">
-                Professional export trading enterprise connecting verified Indonesian certified suppliers with global B2B markets for pure organic coconut sugar.
+                Professional export trading enterprise connecting verified Indonesian producers with global B2B markets for 100% pure conventional granulated coconut sugar.
             </p>
         </div>
         <div class="text-gray-300 text-xs sm:text-sm space-y-1 md:text-right">
